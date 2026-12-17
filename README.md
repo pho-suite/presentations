@@ -1,2 +1,3 @@
-# presentations
-PHO Presentations: planned presentation app for PHO Suite
+# PHO Presentations
+
+Planned presentation app for PHO Suite. Not started yet.
